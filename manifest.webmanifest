@@ -1,0 +1,14 @@
+{
+  "name": "PlayTheRecord",
+  "short_name": "PlayTheRecord",
+  "description": "A cosy pixel-art player for music you own.",
+  "id": "./", "start_url": "./", "scope": "./",
+  "display": "standalone",
+  "background_color": "#21112b", "theme_color": "#fbe6db",
+  "categories": ["music"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/full-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
